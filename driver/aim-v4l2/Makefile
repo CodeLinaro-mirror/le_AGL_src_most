@@ -5,7 +5,7 @@ SRC := $(shell pwd)
 
 obj-m += aim_v4l2.o
 aim_v4l2-y := video.o
-CFLAGS_video.o := -Idrivers/media/video -I$(src)/../../mostcore/files/
+CFLAGS_video.o := -Idrivers/media/video -I$(src)/../include/
 
 all:
 	$(MAKE) -C $(KERNEL_SRC) M=$(SRC) modules

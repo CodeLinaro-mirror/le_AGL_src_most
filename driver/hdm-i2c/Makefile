@@ -4,7 +4,7 @@
 SRC := $(shell pwd)
 
 obj-m += hdm_i2c.o
-CFLAGS_hdm_i2c.o := -I$(src)/../../mostcore/files
+CFLAGS_hdm_i2c.o := -I$(src)/../include/
 
 all:
 	$(MAKE) -C $(KERNEL_SRC) M=$(SRC) modules

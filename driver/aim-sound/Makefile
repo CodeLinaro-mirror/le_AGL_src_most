@@ -5,7 +5,7 @@ SRC := $(shell pwd)
 
 obj-m += aim_sound.o
 aim_sound-y := sound.o
-CFLAGS_sound.o := -I$(src)/../../mostcore/files/
+CFLAGS_sound.o := -I$(src)/../include/
 
 all:
 	$(MAKE) -C $(KERNEL_SRC) M=$(SRC) modules

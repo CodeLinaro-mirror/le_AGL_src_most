@@ -5,7 +5,7 @@ SRC := $(shell pwd)
 
 obj-m += aim_cdev.o
 aim_cdev-y := cdev.o
-CFLAGS_cdev.o := -I$(src)/../../mostcore/files/
+CFLAGS_cdev.o := -I$(src)/../include/
 
 all:
 	$(MAKE) -C $(KERNEL_SRC) M=$(SRC) modules

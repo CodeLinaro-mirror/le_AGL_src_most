@@ -5,7 +5,7 @@ SRC := $(shell pwd)
 
 obj-m += hdm_dim2.o
 hdm_dim2-y := dim2_hdm.o dim2_hal.o dim2_sysfs.o
-CFLAGS_dim2_hdm.o := -I$(src)/../../mostcore/files -I$(src)/../../aim-network/files
+CFLAGS_dim2_hdm.o := -I$(src)/../include/
 
 all:
 	$(MAKE) -C $(KERNEL_SRC) M=$(SRC) modules
